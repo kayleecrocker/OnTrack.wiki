@@ -1,4 +1,5 @@
 # Welcome to OnTrack Wiki 📋
+by Kaylee Crocker
 
 ## Overview
 OnTrack is an Android productivity and wellness app focused on helping users organize their to-do list, manage their sleep schedule, and remember to have fun!
@@ -46,9 +47,15 @@ Phase 4: Notifications
 ## Wiki Navigation
 
 [[Architecture]]
+
 [[Database Schema]]
+
 [[Task System]]
+
 [[Sleep Tracking]]
+
 [[Hobby Tracking]]
+
 [[Development Roadmap]]
+
 [[Setup Guide]]
