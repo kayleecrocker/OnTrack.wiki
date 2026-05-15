@@ -1,5 +1,3 @@
-# Architecture
-
 ## Overview
 
 OnTrack follows the MVVM (Model-View-ViewModel) architecture pattern alongside a layered data architecture using Room and SQLite.
@@ -16,7 +14,7 @@ The goal of this architecture is to:
 - isolate responsibilities between classes
 
 
-# High-Level Architecture
+## High-Level Architecture
 
 ```text
 Fragment / Activity
@@ -32,9 +30,9 @@ Fragment / Activity
      SQLite
 ```
 
-# Architectural Layers
+## Architectural Layers
 
-## View Layer
+### View Layer
 
 The View layer contains:
 - Activities
@@ -53,7 +51,7 @@ The View layer should NOT:
 - contain business logic
 - execute SQL queries
 
-### Example Classes
+#### Example Classes
 
 ```text
 MainActivity
@@ -63,7 +61,7 @@ HobbiesFragment
 TaskAdapter
 ```
 
-# ViewModel Layer
+## ViewModel Layer
 
 The ViewModel layer stores and manages UI-related data.
 
@@ -77,7 +75,7 @@ The ViewModel acts as a bridge between:
 - UI components
 - application data
 
-### Example Classes
+#### Example Classes
 
 ```text
 TaskViewModel
@@ -85,7 +83,7 @@ SleepViewModel
 HobbyViewModel
 ```
 
-# Repository Layer
+## Repository Layer
 
 Repositories abstract data access from the ViewModel.
 
@@ -103,7 +101,7 @@ Future extensions may include:
 - REST APIs
 - caching systems
 
-### Example Classes
+#### Example Classes
 
 ```text
 TaskRepository
@@ -111,7 +109,7 @@ SleepRepository
 HobbyRepository
 ```
 
-# DAO Layer
+## DAO Layer
 
 DAO (Data Access Object) classes define database operations.
 
@@ -123,7 +121,7 @@ Responsibilities:
 
 DAO classes contain SQL query definitions using Room annotations.
 
-### Example Classes
+#### Example Classes
 
 ```text
 TaskDao
@@ -131,7 +129,7 @@ SleepDao
 HobbyDao
 ```
 
-### Example Operations
+#### Example Operations
 
 ```text
 insertTask()
@@ -140,7 +138,7 @@ updateTask()
 getAllTasks()
 ```
 
-# Database Layer
+## Database Layer
 
 OnTrack uses Room as an abstraction layer over SQLite.
 
@@ -151,13 +149,13 @@ Responsibilities:
 
 The Room database acts as the central access point for all application data.
 
-### Database Class
+#### Database Class
 
 ```text
 AppDatabase
 ```
 
-### Entities
+#### Entities
 
 ```text
 Task
@@ -165,31 +163,7 @@ SleepEntry
 HobbyEntry
 ```
 
-# Feature Architecture
-
-Each major feature follows the same internal structure.
-
-## Example: Task Feature
-
-```text
-TasksFragment
-    ↓
-TaskViewModel
-    ↓
-TaskRepository
-    ↓
-TaskDao
-    ↓
-Room Database
-```
-
-This consistency improves:
-- scalability
-- debugging
-- readability
-- onboarding
-
-# Navigation Architecture
+## Navigation Architecture
 
 The application uses a single-activity architecture with fragment-based navigation.
 
@@ -217,48 +191,9 @@ Benefits:
 - structured relational storage
 - lifecycle-safe database access
 
-# Future Architectural Extensions
+## Technology Stack
 
-Potential future improvements include:
-
-## Notifications
-Using:
-```text
-WorkManager
-AlarmManager
-NotificationManager
-```
-
-## Cloud Sync
-Possible integration with:
-- Firebase
-- REST APIs
-
-## Analytics
-Potential additions:
-- productivity trends
-- sleep statistics
-- hobby tracking insights
-
-# Design Principles
-
-The architecture follows several core principles:
-
-## Separation of Concerns
-Each layer has a clearly defined responsibility.
-
-## Single Responsibility Principle
-Classes should have one primary purpose.
-
-## Scalability
-New features should integrate cleanly without major restructuring.
-
-## Maintainability
-Code should remain readable and modular as the project grows.
-
-# Technology Stack
-
-## Core Technologies
+### Core Technologies
 
 ```text
 Java
@@ -266,7 +201,7 @@ XML
 Android Studio
 ```
 
-## Android Libraries
+### Android Libraries
 
 ```text
 Room
@@ -275,7 +210,7 @@ ViewModel
 LiveData
 ```
 
-## Architecture Pattern
+### Architecture Pattern
 
 ```text
 MVVM
