@@ -50,12 +50,8 @@ Phase 4: Notifications
 
 [[Database Schema]]
 
-[[Task System]]
+[[Requirements]]
 
-[[Sleep Tracking]]
+[[CRC Cards]]
 
-[[Hobby Tracking]]
-
-[[Development Roadmap]]
-
-[[Setup Guide]]
+[[UI Mockup]]
