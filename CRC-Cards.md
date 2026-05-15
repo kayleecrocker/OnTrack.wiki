@@ -7,7 +7,16 @@
 | Host the primary fragments | `SleepFragment` |
 | Coordinate high-level app navigation | `HobbiesFragment` |
 
-## TasksFragment
+### TasksFragment
+| Responsibilities | Collaborators |
+|---|---|
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
+### SleepFragment
 | Responsibilities | Collaborators |
 |---|---|
 |  |  |
