@@ -23,19 +23,13 @@ The following features are intentionally excluded from the current project scope
 - Cross-platform support
 - Desktop or web versions
 
----
-
 ### User Needs
-
-#### Target Users
 
 The target users include:
 - Students
 - Individuals managing busy schedules
 - Users seeking better productivity habits
 - Users attempting to maintain healthier routines
-
-## Pain Points
 
 Users may experience:
 - Difficulty organizing tasks
@@ -63,27 +57,19 @@ OnTrack aims to provide a lightweight and organized solution to these problems.
 
 ### Functional Requirements
 
-## Task Requirements
+#### Task Requirements
 
-### FR-1
-The system shall allow users to create tasks.
+**FR-001**: The system shall allow users to create tasks.
 
-### FR-2
-The system shall allow users to edit tasks.
+**FR-002**: The system shall allow users to edit tasks.
 
-### FR-3
-The system shall allow users to delete tasks.
+**FR-003**: The system shall allow users to delete tasks.
 
-### FR-4
-The system shall allow users to mark tasks as completed.
+**FR-004**: The system shall allow users to mark tasks as completed.
 
-### FR-5
-The system shall allow users to assign priorities to tasks.
+**FR-005**: The system shall allow users to assign priorities to tasks.
 
-### FR-6
-The system shall display tasks in a scrollable list.
-
----
+**FR-006**: The system shall display tasks in a scrollable list.
 
 ## Sleep Requirements
 
