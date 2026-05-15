@@ -1,6 +1,6 @@
-### View Layer
+## View Layer
 
-## `MainActivity`
+### `MainActivity`
 | Responsibilities | Collaborators |
 |---|---|
 | Serve as the application's main entry point | `TasksFragment` |
