@@ -7,7 +7,7 @@
 | Host the primary fragments | `SleepFragment` |
 | Coordinate high-level app navigation | `HobbiesFragment` |
 
-### TasksFragment
+### `TasksFragment`
 | Responsibilities | Collaborators |
 |---|---|
 |  |  |
@@ -16,7 +16,7 @@
 |  |  |
 |  |  |
 
-### SleepFragment
+### `SleepFragment`
 | Responsibilities | Collaborators |
 |---|---|
 |  |  |
@@ -25,4 +25,19 @@
 |  |  |
 |  |  |
 
-### ViewModel Layer
+## ViewModel Layer
+
+## Repository Layer
+
+## DAO Layer
+
+## Database Layer
+
+### `AppDatabase`
+| Responsibilities | Collaborators |
+|---|---|
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
