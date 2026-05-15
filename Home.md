@@ -36,16 +36,19 @@ The app includes:
 ## Development Roadmap
 
 Phase 1: Task management MVP
+
 Phase 2: Sleep tracking
+
 Phase 3: Hobby tracking
+
 Phase 4: Notifications
 
 ## Wiki Navigation
 
-- [[Architecture]]
-- [[Database Schema]]
-- [[Task System]]
-- [[Sleep Tracking]]
-- [[Hobby Tracking]]
-- [[Development Roadmap]]
-- [[Setup Guide]]
+[[Architecture]]
+[[Database Schema]]
+[[Task System]]
+[[Sleep Tracking]]
+[[Hobby Tracking]]
+[[Development Roadmap]]
+[[Setup Guide]]
