@@ -61,7 +61,7 @@ HobbiesFragment
 TaskAdapter
 ```
 
-## ViewModel Layer
+### ViewModel Layer
 
 The ViewModel layer stores and manages UI-related data.
 
@@ -83,7 +83,7 @@ SleepViewModel
 HobbyViewModel
 ```
 
-## Repository Layer
+### Repository Layer
 
 Repositories abstract data access from the ViewModel.
 
@@ -109,7 +109,7 @@ SleepRepository
 HobbyRepository
 ```
 
-## DAO Layer
+### DAO Layer
 
 DAO (Data Access Object) classes define database operations.
 
@@ -138,7 +138,7 @@ updateTask()
 getAllTasks()
 ```
 
-## Database Layer
+### Database Layer
 
 OnTrack uses Room as an abstraction layer over SQLite.
 
@@ -167,7 +167,7 @@ HobbyEntry
 
 The application uses a single-activity architecture with fragment-based navigation.
 
-## Main Components
+### Main Components
 
 ```text
 MainActivity
@@ -181,7 +181,7 @@ Navigation is managed through:
 - Fragment transactions
 
 
-# Data Persistence
+## Data Persistence
 
 All application data is stored locally using SQLite through Room.
 
