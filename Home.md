@@ -1,4 +1,4 @@
-# OnTrack Wiki
+# Welcome to OnTrack Wiki 📋
 
 ## Overview
 OnTrack is an Android productivity and wellness app focused on helping users organize their to-do list, manage their sleep schedule, and remember to have fun!
@@ -8,8 +8,6 @@ The app includes:
 - Sleep tracking
 - Hobby/activity tracking
 - Customizable reminders
-
----
 
 ## Upcoming Features
 
@@ -27,8 +25,6 @@ The app includes:
 - Track time spent on activities
 - Measure real enjoyment
 
----
-
 ## Technologies
 - Java
 - XML
@@ -37,25 +33,14 @@ The app includes:
 - RecyclerView
 - MVVM Architecture
 
----
+## Development Roadmap
 
-# Development Roadmap
+Phase 1: Task management MVP
+Phase 2: Sleep tracking
+Phase 3: Hobby tracking
+Phase 4: Notifications
 
-## Phase 1
-- Task management MVP
-
-## Phase 2
-- Sleep tracking
-
-## Phase 3
-- Hobby tracking
-
-## Phase 4
-- Notifications and polish
-
----
-
-# Wiki Navigation
+## Wiki Navigation
 
 - [[Architecture]]
 - [[Database Schema]]
