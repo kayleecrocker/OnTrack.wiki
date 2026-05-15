@@ -74,7 +74,7 @@ OnTrack aims to provide a lightweight and organized solution to these problems.
 
 **HM-003**: The system shall display previous hobby entries.
 
-#### Non-Functional Requirements
+### Non-Functional Requirements
 
 **NF-001**: The application shall be developed using Java.
 
