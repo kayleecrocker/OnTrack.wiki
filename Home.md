@@ -16,6 +16,7 @@ The app includes:
 - Create, edit, and delete tasks
 - Task prioritization
 - Completion tracking
+- Projects: groups of tasks with one overall goal
 
 ### Sleep
 - Automatic sleep schedule logging
