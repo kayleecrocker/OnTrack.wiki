@@ -40,98 +40,52 @@ Users may experience:
 
 OnTrack aims to provide a lightweight and organized solution to these problems.
 
-# Definitions
-
-| Term | Definition |
-|---|---|
-| Task | A user-created item representing work or responsibilities |
-| Priority | The importance level assigned to a task |
-| Sleep Entry | A recorded sleep and wake session |
-| Hobby Entry | A logged recreational or leisure activity |
-| MVVM | Model-View-ViewModel architectural pattern |
-| Repository | Layer responsible for abstracting data access |
-| DAO | Data Access Object used for database operations |
-| Room | Android persistence library built on SQLite |
-
-## Requirements
-
 ### Functional Requirements
 
-#### Task Requirements
+#### Task Manager Requirments
 
-**FR-001**: The system shall allow users to create tasks.
+**TM-001**: The system shall allow users to create tasks.
 
-**FR-002**: The system shall allow users to edit tasks.
+**TM-002**: The system shall allow users to edit tasks.
 
-**FR-003**: The system shall allow users to delete tasks.
+**TM-003**: The system shall allow users to delete tasks.
 
-**FR-004**: The system shall allow users to mark tasks as completed.
+**TM-004**: The system shall allow users to mark tasks as completed.
 
-**FR-005**: The system shall allow users to assign priorities to tasks.
+**TM-005**: The system shall assign priorities to tasks.
 
-**FR-006**: The system shall display tasks in a scrollable list.
+**TM-006**: The system shall display tasks in a scrollable list.
 
-## Sleep Requirements
+#### Sleep Manager Requirements
 
-### FR-7
-The system shall allow users to log sleep times.
+**SM-001**: The system shall calculate sleep duration.
 
-### FR-8
-The system shall allow users to log wake times.
+**SM-002**: The system shall automatically record approximate time user goes to bed.
 
-### FR-9
-The system shall calculate sleep duration.
+**SM-003**: The system shall automatically record approximate time user wakes up.
 
-### FR-10
-The system shall display previous sleep entries.
+**SM-004**: The system shall allow the user to set a sleep schedule.
 
----
+#### Hobby Manager Requirements
 
-## Hobby Requirements
+**HM-001**: The system shall allow users to log hobbies or recreational activities.
 
-### FR-11
-The system shall allow users to log hobbies or recreational activities.
+**HM-002**: The system shall allow users to record activity durations.
 
-### FR-12
-The system shall allow users to record activity durations.
+**HM-003**: The system shall display previous hobby entries.
 
-### FR-13
-The system shall display previous hobby entries.
+#### Non-Functional Requirements
 
----
+**NF-001**: The application shall be developed using Java.
 
-## Navigation Requirements
+**NF-001**: The application shall use XML-based layouts.
 
-### FR-14
-The system shall provide bottom navigation between:
-- Tasks
-- Sleep
-- Hobbies
+**NF-001**: The application shall use Room for local data persistence.
 
----
+**NF-001**: The application shall follow MVVM architecture.
 
-# Non-Functional Requirements
+**NF-001**: The application shall persist user data between sessions.
 
-### NFR-1
-The application shall be developed using Java.
+**NF-001**: The application shall operate offline without requiring internet access.
 
-### NFR-2
-The application shall use XML-based layouts.
-
-### NFR-3
-The application shall use Room for local data persistence.
-
-### NFR-4
-The application shall follow MVVM architecture.
-
-### NFR-5
-The application shall persist user data between sessions.
-
-### NFR-6
-The application shall operate offline without requiring internet access.
-
-### NFR-7
-The application shall provide a responsive and user-friendly interface.
-
-### NFR-8
-The application shall run on Android devices supported by Android Studio project configuration.
+**NF-001**: The application shall run on Android devices supported by Android Studio project configuration.
