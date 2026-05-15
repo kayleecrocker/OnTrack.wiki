@@ -50,7 +50,7 @@ Phase 4: Notifications
 
 [[Database Schema]]
 
-[[Requirements]]
+[[Software Requirements Specification]]
 
 [[CRC Cards]]
 
