@@ -40,9 +40,9 @@ Users may experience:
 
 OnTrack aims to provide a lightweight and organized solution to these problems.
 
-### Functional Requirements
+## Functional Requirements
 
-#### Task Manager Requirments
+### Task Manager Requirments
 
 **TM-001**: The system shall allow users to create tasks.
 
@@ -56,7 +56,7 @@ OnTrack aims to provide a lightweight and organized solution to these problems.
 
 **TM-006**: The system shall display tasks in a scrollable list.
 
-#### Sleep Manager Requirements
+### Sleep Manager Requirements
 
 **SM-001**: The system shall calculate sleep duration.
 
@@ -66,7 +66,7 @@ OnTrack aims to provide a lightweight and organized solution to these problems.
 
 **SM-004**: The system shall allow the user to set a sleep schedule.
 
-#### Hobby Manager Requirements
+### Hobby Manager Requirements
 
 **HM-001**: The system shall allow users to log hobbies or recreational activities.
 
@@ -74,7 +74,7 @@ OnTrack aims to provide a lightweight and organized solution to these problems.
 
 **HM-003**: The system shall display previous hobby entries.
 
-### Non-Functional Requirements
+## Non-Functional Requirements
 
 **NF-001**: The application shall be developed using Java.
 
