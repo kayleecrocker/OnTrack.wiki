@@ -32,6 +32,7 @@ The app includes:
 - XML
 - Android Studio
 - Room Database
+- SQLite
 - RecyclerView
 - MVVM Architecture
 
