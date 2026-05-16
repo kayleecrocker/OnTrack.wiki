@@ -167,8 +167,6 @@ HobbyEntry
 
 The application uses a single-activity architecture with fragment-based navigation.
 
-### Main Components
-
 ```text
 MainActivity
  ├── TasksFragment
