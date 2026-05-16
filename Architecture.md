@@ -51,7 +51,7 @@ The View layer should NOT:
 - contain business logic
 - execute SQL queries
 
-#### Example Classes
+**Example Classes**
 
 ```text
 MainActivity
@@ -75,7 +75,7 @@ The ViewModel acts as a bridge between:
 - UI components
 - application data
 
-#### Example Classes
+**Example Classes**
 
 ```text
 TaskViewModel
@@ -101,7 +101,7 @@ Future extensions may include:
 - REST APIs
 - caching systems
 
-#### Example Classes
+**Example Classes**
 
 ```text
 TaskRepository
@@ -121,7 +121,7 @@ Responsibilities:
 
 DAO classes contain SQL query definitions using Room annotations.
 
-#### Example Classes
+**Example Classes**
 
 ```text
 TaskDao
@@ -129,7 +129,7 @@ SleepDao
 HobbyDao
 ```
 
-#### Example Operations
+**Example Operations**
 
 ```text
 insertTask()
@@ -149,13 +149,13 @@ Responsibilities:
 
 The Room database acts as the central access point for all application data.
 
-#### Database Class
+**Database Class**
 
 ```text
 AppDatabase
 ```
 
-#### Entities
+**Entities**
 
 ```text
 Task
