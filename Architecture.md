@@ -98,7 +98,6 @@ Currently, repositories communicate with:
 
 Future extensions may include:
 - cloud synchronization
-- REST APIs
 - caching systems
 
 **Example Classes**
