@@ -181,6 +181,7 @@ MainActivity
     │       ├── Tasks
     │       └── Projects
     └── HobbiesFragment
+```
 
 ## Data Persistence
 
