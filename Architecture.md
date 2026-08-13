@@ -164,19 +164,23 @@ HobbyEntry
 
 ## Navigation Architecture
 
-The application uses a single-activity architecture with fragment-based navigation.
+The app uses **Android Jetpack Navigation Component** to manage navigation between fragments.
+The `MainActivity` contains a single `NavHostFragment`, which displays the current destination from the application's navigation graph.
+
+The bottom navigation bar is used for switching between the app's top-level destinations, while the Navigation Component handles navigation to deeper screens such as task details.
+
+**Structure**
 
 ```text
 MainActivity
- ├── TasksFragment
- ├── SleepFragment
- └── HobbiesFragment
-```
-
-Navigation is managed through:
-- BottomNavigationView
-- Fragment transactions
-
+├── BottomNavigationView
+└── NavHost
+    ├── SleepFragment
+    ├── TasksFragment
+    │   └── ViewPager2
+    │       ├── Tasks
+    │       └── Projects
+    └── HobbiesFragment
 
 ## Data Persistence
 
